@@ -62,9 +62,11 @@ TODO-API/
 
 ## API Endpoints
 
-- `POST /api/auth/register` - Register
-- `POST /api/auth/login` - Login
-- `GET /api/todos` - Get all todos
-- `POST /api/todos` - Create todo
-- `PUT /api/todos/:id` - Update todo
-- `DELETE /api/todos/:id` - Delete todo
+- `POST /auth/register` - Register
+- `POST /auth/login` - Login
+- `GET /todos` - Get all todos
+- `POST /todos` - Create todo
+- `PUT /todos/:id` - Update todo
+- `DELETE /todos/:id` - Delete todo
+  
+#### The API will be available at `http://localhost:${PORT}` and Swagger docs at `http://localhost:${PORT}/api-docs`.
