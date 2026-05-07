@@ -24,6 +24,42 @@ JWT_SECRET=your-secret-key
 npm start
 ```
 
+## Project Structure
+
+```
+TODO-API/
+├── src/
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   └── todoController.js
+│   ├── middleware/
+│   │   ├── asyncWrapper.js
+│   │   ├── auth.js
+│   │   ├── errorHandler.js
+│   │   └── validation.js
+│   ├── models/
+│   │   ├── Todo.js
+│   │   └── User.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   └── todos.js
+│   ├── services/
+│   │   ├── authService.js
+│   │   └── todoService.js
+│   ├── utils/
+│   │   ├── appError.js
+│   │   ├── generateJWT.js
+│   │   ├── statusText.js
+│   │   └── validation.js
+│   ├── app.js
+│   └── server.js
+└── test/
+    ├── authService.test.js
+    └── todoService.test.js
+```
+
 ## API Endpoints
 
 - `POST /api/auth/register` - Register
